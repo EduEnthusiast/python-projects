@@ -1,0 +1,6 @@
+city_name=(input("Enter the names of the city : "))
+coordinates_1=(input("Enter the latitude of the city : "))
+coordinates_2=(input("Enter the longitude of the city : "))
+coordinates=(coordinates_1 , coordinates_2)   
+print(coordinates)
+print(type(coordinates))
